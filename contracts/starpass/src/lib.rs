@@ -1,5 +1,7 @@
 #![no_std]
 
+mod features_47_48_49_50;
+
 use soroban_sdk::{
     contract, contracterror, contractimpl, contracttype, token, Address, BytesN, Env, String,
     Symbol, Vec,
